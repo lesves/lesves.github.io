@@ -1,5 +1,6 @@
 +++
-title = "Galaxy Collision Simulator (C++ semestral project)"
+title = "Galaxy Collision Simulator"
+description = "C++ semestral project"
 slug = "galaxy"
 date = "2024-02-01"
 

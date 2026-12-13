@@ -1,5 +1,6 @@
 +++
-title = "Parallel-in-time Methods for Particle Simulations (Project at TUM)"
+title = "Parallel-in-time Methods for Particle Simulations"
+description = "Project at TUM"
 slug = "mol-dyn"
 date = "2025-02-01"
 

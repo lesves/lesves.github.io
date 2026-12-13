@@ -1,16 +1,21 @@
-{% extends "base_aside.html" %}
+{% extends "base.html" %}
 
 {% block title %}{{ section.title }}{% endblock %}
 
 {% block main %}
     {{ section.content | safe }}
 
-    <table>
+    <table class="entry-list">
+        <tr><th>Year</th><th>Title</th><th>Language</th></tr>
         {% for page in section.pages %}
+        {% set language = page.extra.lang | default(value="en") %}
         <tr>
             <td>{{ page.year }}</td>
-            <td><a href="{% if page.extra.url %}{{ page.extra.url }}{% else %}{{ page.permalink }}{% endif %}">{{ page.title }}</a></td>
-            <td>{{ page.extra.lang|default(value="en") }}</td>
+            <td>
+                <a href="{% if page.extra.url %}{{ page.extra.url }}{% else %}{{ page.permalink }}{% endif %}">{{ page.title }}</a>
+                {% if page.description %}({{ page.description }}){% endif %}
+            </td>
+            <td>{% if language == "en" %}English{% elif language == "cs" %}Czech{% else %}{{ language }}{% endif %}</td>
         </tr>
         {% endfor %}
     </table>

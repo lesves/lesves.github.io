@@ -1,5 +1,6 @@
 +++
-title = "Analýza hodnocení filmů z IMDB (Statistics project)"
+title = "Analýza hodnocení filmů z IMDB"
+description = "Statistics project"
 slug = "stats"
 date = "2024-07-01"
 

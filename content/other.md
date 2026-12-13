@@ -8,6 +8,8 @@ slug = "other"
 ## Recommendations
 - **Book**: My favorite book is Meditations by Marcus Aurelius (Hovory k sobě in Czech). I have never found so much great advice in one place that is so easy to read.
 - **Website**: [Hacker News](https://news.ycombinator.com/) — Always one technology trend before the rest of the world
+- **Cheat sheet**: [Useful inequalities by László Kozma](https://www.lkozma.net/inequalities_cheat_sheet/ineq.pdf)
+- **Currency**: Bitcoin
 
 ## Deadly hangman [Czech]
 Due to "popular" request, I am also returning the link to my [deadly hangman game](/other/deadly-hangman/) (it tries to find words that don't fit your guesses). 

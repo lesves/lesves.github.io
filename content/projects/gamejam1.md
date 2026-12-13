@@ -1,5 +1,6 @@
 +++
-title = "Argonauts' B-Team (GDS Prague 48h game jam submission, with Nikita, Matouš, and Vojta)"
+title = "Argonauts' B-Team"
+description = "GDS Prague 48h game jam submission, with Nikita, Matouš, and Vojta"
 slug = "gamejam1"
 date = "2025-12-04"
 

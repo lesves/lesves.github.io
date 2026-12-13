@@ -1,5 +1,6 @@
 +++
-title = "Dronesai (honorable mention at GDS Prague 48h game jam, with Nikita, Matouš, and Vojta)"
+title = "Dronesai"
+description = "honorable mention at GDS Prague 48h game jam, with Nikita, Matouš, and Vojta"
 slug = "gamejam2"
 date = "2026-12-10"
 

@@ -10,7 +10,7 @@
 
 		<link rel="stylesheet" href="{{ get_url(path='main.css') }}" />
 
-		<script defer src="https://an.lv.skytoss.cz/script.js" data-website-id="ff0c9487-7658-465c-9e6e-c5051b62440e"></script>
+		<!--<script defer src="https://an.lv.skytoss.cz/script.js" data-website-id="ff0c9487-7658-465c-9e6e-c5051b62440e"></script>-->
 
 		<!-- Katex -->
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" integrity="sha384-5TcZemv2l/9On385z///+d7MSYlvIEw9FuZTIdZ14vJLqWphw7e7ZPuOiCHJcFCP" crossorigin="anonymous">
@@ -51,10 +51,8 @@
                 {% endblock %}
             </header>
             <main>
-                <aside>
-                    {% block aside %}
-                    {% endblock %}
-                </aside>
+                {% block aside %}
+                {% endblock %}
                 <section>
                     {% block main %}
                     {% endblock %}

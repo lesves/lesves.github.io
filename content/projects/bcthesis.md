@@ -1,5 +1,6 @@
 +++
-title = "Cellular Wound Healing Monitoring Tool (Bachelor's Thesis)"
+title = "Cellular Wound Healing Monitoring Tool"
+description = "Bachelor's thesis, advised by Adam Novozámský"
 slug = "bcthesis"
 date = "2025-06-01"
 

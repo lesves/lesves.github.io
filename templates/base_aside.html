@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 
 {% block aside %}
+<aside>
     <img class="photo" src="{{ get_url(path="photo.jpg") }}" alt="A photo of me">
     <span>
         <img src="{{ get_url(path="icons/map-pin.svg") }}" class="icon" alt="location" />
@@ -24,4 +25,5 @@
         <pre>BD74 D60D 8117 4077 0278
 2396 AC86 4FD0 0689 67D5</pre>
     </span>
+</aside>
 {% endblock %}

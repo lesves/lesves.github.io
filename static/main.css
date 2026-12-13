@@ -1,4 +1,5 @@
 :root {
+    scrollbar-gutter: stable;
     --background-color: #ffffff;
     --text-color: #333;
     --border-color: #ccc;
@@ -7,7 +8,7 @@
     --aside-width: 20rem;
     --photo-size: 15rem;
     --main-padding: 1rem;
-    --content-width: 50rem;
+    --content-width: 60rem;
 }
 
 /* Dark mode variables */
@@ -118,10 +119,17 @@ aside span img {
 
 section {
     flex-grow: 1;
+    flex-basis: var(--content-width);
+    min-width: 0;
     padding: var(--main-padding);
 }
 
-section p {
+section:only-child {
+    flex-grow: 0;
+    margin: 0 auto;
+}
+
+section > * {
     max-width: var(--content-width);
 }
 
@@ -135,4 +143,30 @@ h1 {
 
 a {
     color: #4477cc;
+}
+
+.entry-list {
+    width: 100%;
+    max-width: var(--content-width);
+    table-layout: fixed;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.entry-list th,
+.entry-list td {
+    padding: 0.25rem 1rem 0.25rem 0;
+    vertical-align: top;
+}
+
+.entry-list th {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.entry-list th:first-child {
+    width: 4rem;
+}
+
+.entry-list th:last-child {
+    width: 6.5rem;
 }
