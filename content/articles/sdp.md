@@ -212,7 +212,7 @@ $$
 P := \sum_{k=0}^\infty(A^k)^TA^k
 $$
 Existence: Protože $\rho(A) < 1$, tak víme, že existuje norma taková, že $\\|A\\| < 1$ (Podobně jako v důkazu Neumannových řad). Pak s použitím ekvivalence norem získáváme 
-$\sum_{k=0}^\infty\\|(A^k)^TA^k\\| \leq \sum_{k=0}^\infty \\|A^T\\|^k\\|A\\|^k \leq \sum_{k=0}^\infty c\\|A\\|^k\\|A\\|^k \leq c\sum_{k=0}^\infty(r^2)^k = \frac{c}{1-r^2} < \infty$.
+$\sum_{k=0}^\infty\\|(A^k)^TA^k\\| \leq \sum_{k=0}^\infty \\|(A^k)^T\\|\\|A^k\\| \leq \sum_{k=0}^\infty c\\|A^k\\|\\|A^k\\| \leq c\sum_{k=0}^\infty(r^2)^k = \frac{c}{1-r^2} < \infty$.
 
 Positivní definitnost: Pro $k=0$ máme jednotkovou matici a zbytek jsou matice ve tvaru $X^TX\succeq 0$.
 
